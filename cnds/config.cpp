@@ -145,6 +145,15 @@ int Config::getDsiMode() {
     return Settings::dsiMode;
 }
 
+// RTC Epoch
+void Config::setRtcEpoch(int rtcEpoch) {
+    Settings::rtcEpoch = rtcEpoch;
+}
+
+int Config::getRtcEpoch() {
+    return Settings::rtcEpoch;
+}
+
 // BIOS Paths
 void Config::setBios9Path(const std::string& bios9Path) {
     Settings::bios9Path = bios9Path;
