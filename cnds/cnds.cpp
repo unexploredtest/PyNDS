@@ -108,6 +108,9 @@ NB_MODULE(cnds, m) {
         .def_static("set_dsi_mode", &Config::setDsiMode, "Set DSi mode")
         .def_static("get_dsi_mode", &Config::getDsiMode, "Get DSi mode")
 
+        .def_static("set_rtc_epoch", &Config::setRtcEpoch, "Set a fixed RTC time in Unix seconds (UTC); 0 uses the host clock")
+        .def_static("get_rtc_epoch", &Config::getRtcEpoch, "Get the fixed RTC time; 0 means the host clock")
+
         .def_static("set_bios_9_path", &Config::setBios9Path, "Set BIOS 9 path")
         .def_static("get_bios_9_path", &Config::getBios9Path, "Get BIOS 9 path")
 

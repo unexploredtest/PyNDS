@@ -68,6 +68,10 @@ class Config {
         static void setDsiMode(int dsiMode);
         static int getDsiMode();
 
+        // RTC Epoch
+        static void setRtcEpoch(int rtcEpoch);
+        static int getRtcEpoch();
+
         // BIOS Paths
         static void setBios9Path(const std::string& bios9Path);
         static std::string getBios9Path();
